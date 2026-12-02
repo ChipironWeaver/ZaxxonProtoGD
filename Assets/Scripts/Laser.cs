@@ -1,4 +1,5 @@
 using DG.Tweening;
+using UnityEditor;
 using UnityEngine;
 
 public class Laser : MonoBehaviour
@@ -10,7 +11,13 @@ public class Laser : MonoBehaviour
 
     void Start()
     {
-        DOTween.Sequence().AppendInterval(_maxLiveDuration).OnComplete(() => Destroy(gameObject));
+        DOTween.Sequence().AppendInterval(_maxLiveDuration).OnComplete(() =>
+        {
+            Debug.Log("boom bamm");
+            Destroy(gameObject);
+           
+        });
+        Debug.Log("boom");
     }
     
     void OnTriggerEnter(Collider other)
