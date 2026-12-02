@@ -11,11 +11,12 @@ GameObject:
   - component: {fileID: 3881372679797688433}
   - component: {fileID: 6133484975324290117}
   - component: {fileID: 5440258754717692591}
+  - component: {fileID: -7970595299589475022}
   - component: {fileID: 8924680311368873663}
   - component: {fileID: 7786571198403217551}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -69,6 +70,19 @@ MonoBehaviour:
   _fireCooldown: 0.25
   _laserPrefab: {fileID: 1431497014108470721, guid: 8faf6e54c0eddf4498b95f461cd51ba1, type: 3}
   _laserSpeed: 30
+--- !u!114 &-7970595299589475022
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4401307240491457082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14c9032f40cd2d44a8cd2c13e0c7e8a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damageable
+  _maxHealth: 0.1
 --- !u!54 &8924680311368873663
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -238,7 +252,7 @@ GameObject:
   - component: {fileID: 4796348319983873135}
   - component: {fileID: 6699775021734688064}
   - component: {fileID: 7439391945509929555}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Visual
   m_TagString: Untagged
   m_Icon: {fileID: 0}
