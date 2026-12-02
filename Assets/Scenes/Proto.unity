@@ -1374,6 +1374,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 6
       objectReference: {fileID: 0}
+    - target: {fileID: 6215138889731648029, guid: 98b643a47ef12a544a599c255f73f9c8, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 7786571198403217551, guid: 98b643a47ef12a544a599c255f73f9c8, type: 3}
     m_RemovedGameObjects: []
@@ -1581,6 +1585,10 @@ PrefabInstance:
       propertyPath: _cameraFollowPoint
       value: 
       objectReference: {fileID: 424914765}
+    - target: {fileID: 6215138889731648029, guid: f4487324d8ee9464b93e1be9ef7f871f, type: 3}
+      propertyPath: m_TagString
+      value: Player
+      objectReference: {fileID: 0}
     - target: {fileID: 6699775021734688064, guid: f4487324d8ee9464b93e1be9ef7f871f, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

@@ -3,13 +3,15 @@ using UnityEngine;
 public class Laser : MonoBehaviour
 {
     [SerializeField] private float _damage;
-    [SerializeField] private LayerMask _selfLayer;
-    [SerializeField] private LayerMask _targetLayer;
+    [SerializeField] private string _selfTag;
+    [SerializeField] private string _targetTag;
     
     void OnTriggerEnter(Collider other)
     {
-        if (other.gameObject.layer == _selfLayer) return;
-        if (other.gameObject.layer == _targetLayer)
+        if (other.gameObject.CompareTag(_selfTag)) return;
+        
+        
+        if (other.gameObject.CompareTag(_targetTag))
         {
             if (other.transform.parent.TryGetComponent(out Damageable damageable)) damageable.OnHit(_damage);
         }

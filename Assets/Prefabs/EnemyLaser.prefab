@@ -49,12 +49,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Laser
   _damage: 1
-  _selfLayer:
-    serializedVersion: 2
-    m_Bits: 64
-  _targetLayer:
-    serializedVersion: 2
-    m_Bits: 8
+  _selfTag: Enemy
+  _targetTag: Player
 --- !u!33 &8397849882290918684
 MeshFilter:
   m_ObjectHideFlags: 0
