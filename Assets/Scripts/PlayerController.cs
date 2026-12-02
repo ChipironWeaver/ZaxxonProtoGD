@@ -40,6 +40,11 @@ public class PlayerController : MonoBehaviour
 
         _cameraFollowPoint.position = new Vector3(_cameraFollowPoint.position.x + velocity.x, 
             _cameraFollowPoint.position.y, _cameraFollowPoint.position.z) ;
+        
+        // Tilt
+        if (_moveInput.y > .1f) transform.localEulerAngles = new Vector3(0, 0, 20);
+        else if (_moveInput.y < -.1f) transform.localEulerAngles = new Vector3(0, 0, -20);
+        else transform.localEulerAngles = Vector3.zero;
     }
 
 

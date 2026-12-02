@@ -12,9 +12,9 @@ public class FuelManager : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        _currentFuel = Mathf.Clamp(_currentFuel - _fuelDepleteRate * Time.deltaTime, 0f, _maxFuel);
-        _fuelFillImg.fillAmount = _currentFuel / _maxFuel;
-        
-        if (_currentFuel <= 0) Destroy(gameObject);
+        // _currentFuel = Mathf.Clamp(_currentFuel - _fuelDepleteRate * Time.deltaTime, 0f, _maxFuel);
+        // _fuelFillImg.fillAmount = _currentFuel / _maxFuel;
+        //
+        // if (_currentFuel <= 0) Destroy(gameObject);
     }
 }
