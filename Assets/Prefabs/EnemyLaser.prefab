@@ -49,6 +49,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Laser
   _damage: 1
+  _maxLiveDuration: 5
   _selfTag: Enemy
   _targetTag: Player
 --- !u!33 &8397849882290918684
