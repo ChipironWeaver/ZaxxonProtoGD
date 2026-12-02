@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3881372679797688433}
   - component: {fileID: 6133484975324290117}
   - component: {fileID: 5440258754717692591}
+  - component: {fileID: -3517627821078266195}
   - component: {fileID: -7970595299589475022}
   - component: {fileID: 8924680311368873663}
   - component: {fileID: 7786571198403217551}
@@ -70,6 +71,21 @@ MonoBehaviour:
   _fireCooldown: 0.25
   _laserPrefab: {fileID: 1431497014108470721, guid: 8faf6e54c0eddf4498b95f461cd51ba1, type: 3}
   _laserSpeed: 30
+--- !u!114 &-3517627821078266195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4401307240491457082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6474b007553f8874484b8263c2eda369, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FuelManager
+  _maxFuel: 10
+  _fuelDepleteRate: 0.5
+  _fuelFillImg: {fileID: 0}
 --- !u!114 &-7970595299589475022
 MonoBehaviour:
   m_ObjectHideFlags: 0
